@@ -3,7 +3,7 @@
 **Candidate Name:** Koppisetti Pranaya Hasini  
 **Institution & Roll Identifier:** VIT-AP University, 23BCE9543  
 **GitHub Repository Link:** https://github.com/Itchybear/VoiceGuard-AI  
-**Target Commit Hash:** UPDATE AFTER FINAL COMMIT
+**Target Commit Hash:** 588ff8e3894b975b22e85fe26bfaa771dde6bec9
 
 ## 1. Problem Definition
 
