@@ -1,13 +1,24 @@
+# Python virtual environment
 .venv/
-__pycache__/
-.pytest_cache/
-*.py[cod]
-*.db
-*.db-wal
-*.db-shm
-.env
-uploaded_transcripts.*
-audit_report.json
-.DS_Store
+venv/
 
-sample_audit_report.json
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
