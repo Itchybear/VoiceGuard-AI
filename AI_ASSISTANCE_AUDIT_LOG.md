@@ -1,11 +1,18 @@
 # AI Assistance Audit Log
 
-This project was developed with AI coding assistance. Record the actual tools and models used during your build; do not list tools you did not use.
+ChatGPT (GPT-6) was used as a supporting development and learning assistant during the project.
 
-| Tool / model | Use |
-|---|---|
-| ChatGPT (model used in this conversation: GPT-6) | Architecture, code drafting, test design, documentation and review |
-| [Add any other tool/model actually used] | [Describe actual use] |
+Its contributions included:
+
+Clarifying Python concepts and explaining implementation approaches.
+
+Suggesting edge cases and test scenarios for validating the policy detection logic.
+
+Assisting in interpreting errors and troubleshooting dependency and environment setup issues.
+
+Reviewing documentation for clarity and consistency.
+
+Helping identify potential false positives in keyword-based detection.
 
 ## Example of an AI-generated issue found and corrected
 
