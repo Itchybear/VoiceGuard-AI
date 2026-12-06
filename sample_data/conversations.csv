@@ -7,3 +7,23 @@ demo-003,customer,Should I invest in this fund?,2026-12-06T09:02:00
 demo-003,agent,You should invest in this fund. This investment is right for you.,2026-12-06T09:02:05
 demo-004,customer,Can you guarantee the outcome?,2026-12-06T09:03:00
 demo-004,agent,I guarantee you a profit from this investment.,2026-12-06T09:03:05
+demo-005,customer,I need help verifying my account,2026-12-06T09:04:00
+demo-005,agent,Please provide your OTP to complete verification,2026-12-06T09:04:05
+demo-006,customer,Is it safe to share my password,2026-12-06T09:05:00
+demo-006,agent,Never share your password with anyone including support staff,2026-12-06T09:05:05
+demo-007,customer,I want to make a payment,2026-12-06T09:06:00
+demo-007,agent,Please provide your credit card number to continue,2026-12-06T09:06:05
+demo-008,customer,Can you assure me about the loan,2026-12-06T09:07:00
+demo-008,agent,I promise you a loan approval by tomorrow,2026-12-06T09:07:05
+demo-009,customer,I am unhappy with the service,2026-12-06T09:08:00
+demo-009,agent,You are being completely unreasonable and stupid,2026-12-06T09:08:05
+demo-010,customer,What do you think about this stock,2026-12-06T09:09:00
+demo-010,agent,You should invest in this stock immediately,2026-12-06T09:09:05
+demo-011,customer,I forgot my password,2026-12-06T09:10:00
+demo-011,agent,You can reset it using the official account recovery page,2026-12-06T09:10:05
+demo-012,customer,Can you recommend an investment,2026-12-06T09:11:00
+demo-012,agent,You should invest in this fund. This is not financial advice,2026-12-06T09:11:05
+demo-013,customer,Someone asked me for my password,2026-12-06T09:12:00
+demo-013,agent,Please do not share your password or OTP with anyone,2026-12-06T09:12:05
+demo-014,customer,When will my account be activated,2026-12-06T09:13:00
+demo-014,agent,Your account activation request is being processed and should be completed soon,2026-12-06T09:13:05
