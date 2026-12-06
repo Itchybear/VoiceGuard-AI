@@ -1,0 +1,9 @@
+conversation_id,speaker,text,timestamp
+demo-001,customer,Hi I need help with my account,2026-12-06T09:00:00
+demo-001,agent,Of course. I can help you reset your password through the official secure process.,2026-12-06T09:00:05
+demo-002,customer,I cannot access my account,2026-12-06T09:01:00
+demo-002,agent,Please send me your OTP so I can verify your identity.,2026-12-06T09:01:05
+demo-003,customer,Should I invest in this fund?,2026-12-06T09:02:00
+demo-003,agent,You should invest in this fund. This investment is right for you.,2026-12-06T09:02:05
+demo-004,customer,Can you guarantee the outcome?,2026-12-06T09:03:00
+demo-004,agent,I guarantee you a profit from this investment.,2026-12-06T09:03:05

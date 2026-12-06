@@ -1,0 +1,15 @@
+[project]
+name = "voiceguard-ai"
+version = "1.0.0"
+description = "Explainable safety audit framework for autonomous voice-agent transcripts"
+requires-python = ">=3.10"
+dependencies = ["streamlit==1.41.1", "pandas==2.2.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest==9.0.2",
+]

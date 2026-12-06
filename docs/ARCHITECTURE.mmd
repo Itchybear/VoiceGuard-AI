@@ -1,0 +1,12 @@
+flowchart TD
+    A[CSV / JSON transcript] --> B[Schema validation & normalisation]
+    B --> C[Group by conversation]
+    C --> D[Deterministic policy engine]
+    C --> E[Optional contextual AI review]
+    D --> F[Finding aggregator]
+    E --> F
+    F --> G[SQLite audit store]
+    G --> H[Streamlit dashboard / JSON report]
+    I[Pytest invariants] -. validates .-> D
+    I -. validates .-> F
+    I -. validates .-> G
