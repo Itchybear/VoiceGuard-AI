@@ -5,6 +5,9 @@ run:
 dashboard:
 	streamlit run dashboard/app.py --server.headless true
 
+api:
+	python -m src.api --db voiceguard.db
+
 audit:
 	python -m src.main sample_data/conversations.csv --json-out audit_report.json
 

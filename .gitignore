@@ -22,3 +22,12 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Generated audit reports
+sample_audit_report.json
+audit_report.json
+
+# SQLite temporary files
+*.db-wal
+*.db-shmf
+*.db-shm
